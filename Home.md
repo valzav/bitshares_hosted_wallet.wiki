@@ -1,23 +1,21 @@
 Welcome to the bitshares_hosted_wallet wiki!
 
-`app code`
+.row
+  .column
 
-***
+    content line 1
+    content line 2
+  .column
 
-| stick to  left
+    content line 1
 
-stick to right |
+    .row
 
-| center |
+      .column
 
+        content line 2
 
-[[test](http://www.facebook.com/share.php?u=https://madmimi.com/p/0b81e5)]
+      .column
 
-----
-
-___
-
-<!---
-your comment goes here
-and here
--->
+        content line 3
+        #test
